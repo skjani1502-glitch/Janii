@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-dark: #050505;
+  --color-surface: #121212;
+  --color-neon-cyan: #00f3ff;
+  --color-neon-pink: #ff00ff;
+  --color-neon-yellow: #fff200;
+  --color-text-main: #e0e0e0;
+  --color-text-dim: #888888;
+  
+  --font-mono: 'Courier New', Courier, monospace;
+  --font-sans: 'Helvetica Neue', Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark text-text-main font-sans;
+  }
+}
+
+.panel-title {
+  @apply text-[0.7rem] uppercase tracking-[0.2em] text-text-dim mb-[25px] flex items-center gap-[10px];
+}
+
+.panel-title::after {
+  content: '';
+  @apply flex-1 h-[1px] bg-white/10;
+}
